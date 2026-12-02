@@ -60,6 +60,8 @@ node server.mjs
 
 Open [http://localhost:3000](http://localhost:3000).
 
+The server listens on 127.0.0.1 only. Set `HOST=0.0.0.0` to expose it on a network (only behind your own access control).
+
 ---
 
 ## How it works
