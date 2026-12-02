@@ -10,6 +10,7 @@ import { validateGrade, validateResearch, validateRewrite } from './lib/validate
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const app = express();
 const PORT = process.env.PORT || 3000;
+const HOST = process.env.HOST || '127.0.0.1';
 
 app.use(express.json({ limit: '50kb' }));
 app.use(express.static(path.join(__dirname, 'public')));
@@ -78,6 +79,6 @@ app.get('/{*splat}', globalLimiter, (req, res) => {
   res.sendFile(path.join(__dirname, 'public', 'index.html'));
 });
 
-app.listen(PORT, () => {
-  console.log(`Outreach Grader running at http://localhost:${PORT}`);
+app.listen(PORT, HOST, () => {
+  console.log(`Outreach Grader running at http://${HOST}:${PORT}`);
 });
