@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.1.2](https://github.com/michaelinghilterra-creator/outreach-grader/compare/outreach-grader-v1.1.1...outreach-grader-v1.1.2) (2026-12-02)
+
+
+### Bug Fixes
+
+* listen on 127.0.0.1 by default ([#7](https://github.com/michaelinghilterra-creator/outreach-grader/issues/7)) ([6e78765](https://github.com/michaelinghilterra-creator/outreach-grader/commit/6e78765f1d08a5291ac4e68b7dd567fe726e89db))
+
 ## [1.1.1](https://github.com/michaelinghilterra-creator/outreach-grader/compare/outreach-grader-v1.1.0...outreach-grader-v1.1.1) (2026-11-04)
 
 
